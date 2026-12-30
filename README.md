@@ -2,6 +2,10 @@
 
 A containerized **Retrieval-Augmented Generation (RAG)** medical Q&A chatbot built with **LangChain, Groq, HuggingFace embeddings, FAISS, Flask, Docker, and Jenkins**.
 
+**Live Demo:** [medical-chatbot-a8lx.onrender.com](https://medical-chatbot-a8lx.onrender.com) *(Render free tier — may take ~30–60s to wake on first visit)*
+
+![AI Medical Chatbot Live Preview](./docs/preview.png)
+
 ## Highlights
 
 - **RAG Pipeline:** Document ingestion with `pypdf`, dense embeddings via `langchain-huggingface`, similarity retrieval using **FAISS** (`faiss-cpu`), and fast LLM inference through **Groq** (`langchain-groq`).
