@@ -3,8 +3,8 @@
 ## Clone the Project
 
 ```bash
-git clone https://github.com/data-guru0/LLMOPS-2-TESTING-MEDICAL.git
-cd LLMOPS-2-TESTING-MEDICAL
+git clone https://github.com/jatinmehra07/Medical-ChatBot.git
+cd Medical-ChatBot
 ```
 
 ## Create a Virtual Environment (Windows)
